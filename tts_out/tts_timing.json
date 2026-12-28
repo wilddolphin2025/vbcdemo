@@ -1,0 +1,464 @@
+{
+ "summary": {
+  "n": 50,
+  "first_audio_p50": 0.0518,
+  "first_audio_p90": 0.0825,
+  "rtf_mean": 0.0348,
+  "rtf_p90": 0.0397,
+  "rtf_total": 0.0348,
+  "threads": 2,
+  "peak_rss_mb": 404.9
+ },
+ "rows": [
+  {
+   "id": "r001",
+   "lang": "ru",
+   "first_audio_s": 0.0412,
+   "synth_s": 0.1288,
+   "audio_s": 3.326,
+   "rtf": 0.0387,
+   "normalized": "Мой город — Москва! Тебе на букву а."
+  },
+  {
+   "id": "r002",
+   "lang": "ru",
+   "first_audio_s": 0.0423,
+   "synth_s": 0.0423,
+   "audio_s": 1.117,
+   "rtf": 0.0379,
+   "normalized": "Тебе на ка."
+  },
+  {
+   "id": "r003",
+   "lang": "ru",
+   "first_audio_s": 0.0441,
+   "synth_s": 0.0441,
+   "audio_s": 1.186,
+   "rtf": 0.0372,
+   "normalized": "Тебе на эн."
+  },
+  {
+   "id": "r004",
+   "lang": "ru",
+   "first_audio_s": 0.0454,
+   "synth_s": 0.0455,
+   "audio_s": 1.267,
+   "rtf": 0.0359,
+   "normalized": "Город на жэ!"
+  },
+  {
+   "id": "r005",
+   "lang": "ru",
+   "first_audio_s": 0.0651,
+   "synth_s": 0.0651,
+   "audio_s": 2.045,
+   "rtf": 0.0318,
+   "normalized": "На двери висит старый замок."
+  },
+  {
+   "id": "r006",
+   "lang": "ru",
+   "first_audio_s": 0.0719,
+   "synth_s": 0.0719,
+   "audio_s": 2.301,
+   "rtf": 0.0313,
+   "normalized": "Мы приехали в старинный зааммок."
+  },
+  {
+   "id": "r007",
+   "lang": "ru",
+   "first_audio_s": 0.0812,
+   "synth_s": 0.0812,
+   "audio_s": 2.73,
+   "rtf": 0.0297,
+   "normalized": "Открой атлас мира на странице двенадцать."
+  },
+  {
+   "id": "r008",
+   "lang": "ru",
+   "first_audio_s": 0.0647,
+   "synth_s": 0.0647,
+   "audio_s": 2.069,
+   "rtf": 0.0313,
+   "normalized": "Это платье сшито из атласа."
+  },
+  {
+   "id": "r009",
+   "lang": "ru",
+   "first_audio_s": 0.0651,
+   "synth_s": 0.0651,
+   "audio_s": 2.045,
+   "rtf": 0.0318,
+   "normalized": "Мукаа для блинов закончилась."
+  },
+  {
+   "id": "r010",
+   "lang": "ru",
+   "first_audio_s": 0.0651,
+   "synth_s": 0.0651,
+   "audio_s": 2.022,
+   "rtf": 0.0322,
+   "normalized": "Это была настоящая мука."
+  },
+  {
+   "id": "r011",
+   "lang": "ru",
+   "first_audio_s": 0.059,
+   "synth_s": 0.059,
+   "audio_s": 1.801,
+   "rtf": 0.0328,
+   "normalized": "Положи кружки на полки."
+  },
+  {
+   "id": "r012",
+   "lang": "ru",
+   "first_audio_s": 0.0605,
+   "synth_s": 0.1436,
+   "audio_s": 4.023,
+   "rtf": 0.0357,
+   "normalized": "Мои любимые города: Пермь, Казань и Сочи."
+  },
+  {
+   "id": "r013",
+   "lang": "ru",
+   "first_audio_s": 0.067,
+   "synth_s": 0.067,
+   "audio_s": 2.08,
+   "rtf": 0.0322,
+   "normalized": "Нижний Новгород стоит на Волге."
+  },
+  {
+   "id": "r014",
+   "lang": "ru",
+   "first_audio_s": 0.0697,
+   "synth_s": 0.0697,
+   "audio_s": 2.278,
+   "rtf": 0.0306,
+   "normalized": "Каталог открывается по ссылке."
+  },
+  {
+   "id": "r015",
+   "lang": "ru",
+   "first_audio_s": 0.0822,
+   "synth_s": 0.0822,
+   "audio_s": 2.637,
+   "rtf": 0.0312,
+   "normalized": "Позвони мне завтра в пятнадцать тридцать."
+  },
+  {
+   "id": "r016",
+   "lang": "ru",
+   "first_audio_s": 0.0977,
+   "synth_s": 0.0978,
+   "audio_s": 3.125,
+   "rtf": 0.0313,
+   "normalized": "В классе двадцать семь учеников и три учителя."
+  },
+  {
+   "id": "r017",
+   "lang": "ru",
+   "first_audio_s": 0.0745,
+   "synth_s": 0.0745,
+   "audio_s": 2.37,
+   "rtf": 0.0314,
+   "normalized": "Урок начнётся первого сентября."
+  },
+  {
+   "id": "r018",
+   "lang": "ru",
+   "first_audio_s": 0.0546,
+   "synth_s": 0.1208,
+   "audio_s": 3.731,
+   "rtf": 0.0324,
+   "normalized": "Цена по запросу — оставьте заявку на сайте."
+  },
+  {
+   "id": "r019",
+   "lang": "ru",
+   "first_audio_s": 0.0327,
+   "synth_s": 0.074,
+   "audio_s": 1.734,
+   "rtf": 0.0427,
+   "normalized": "Ура! Ты победил!"
+  },
+  {
+   "id": "r020",
+   "lang": "ru",
+   "first_audio_s": 0.0273,
+   "synth_s": 0.1112,
+   "audio_s": 2.63,
+   "rtf": 0.0423,
+   "normalized": "Ой, кажется, я ошибся."
+  },
+  {
+   "id": "r021",
+   "lang": "ru",
+   "first_audio_s": 0.0411,
+   "synth_s": 0.0985,
+   "audio_s": 2.802,
+   "rtf": 0.0351,
+   "normalized": "Не грусти, у тебя всё получится."
+  },
+  {
+   "id": "r022",
+   "lang": "ru",
+   "first_audio_s": 0.0341,
+   "synth_s": 0.0914,
+   "audio_s": 2.454,
+   "rtf": 0.0372,
+   "normalized": "Стоп! Подожди секундочку."
+  },
+  {
+   "id": "r023",
+   "lang": "ru",
+   "first_audio_s": 0.038,
+   "synth_s": 0.1231,
+   "audio_s": 3.106,
+   "rtf": 0.0396,
+   "normalized": "Хм, хм, интересный ход."
+  },
+  {
+   "id": "r024",
+   "lang": "ru",
+   "first_audio_s": 0.0444,
+   "synth_s": 0.0938,
+   "audio_s": 2.593,
+   "rtf": 0.0362,
+   "normalized": "Вы уверены, что хотите выйти?"
+  },
+  {
+   "id": "r025",
+   "lang": "ru",
+   "first_audio_s": 0.0419,
+   "synth_s": 0.1022,
+   "audio_s": 2.93,
+   "rtf": 0.0349,
+   "normalized": "Ты знаешь, сколько лет Санкт-Петербургу?"
+  },
+  {
+   "id": "r026",
+   "lang": "ru",
+   "first_audio_s": 0.0417,
+   "synth_s": 0.0933,
+   "audio_s": 2.605,
+   "rtf": 0.0358,
+   "normalized": "Я Чатти, робот из Бангкока."
+  },
+  {
+   "id": "r027",
+   "lang": "ru",
+   "first_audio_s": 0.0857,
+   "synth_s": 0.0857,
+   "audio_s": 2.684,
+   "rtf": 0.0319,
+   "normalized": "Это задание по теме «Презент Симпл»."
+  },
+  {
+   "id": "r028",
+   "lang": "ru",
+   "first_audio_s": 0.0666,
+   "synth_s": 0.0666,
+   "audio_s": 2.069,
+   "rtf": 0.0322,
+   "normalized": "Нажми кнопку «окей» на экране."
+  },
+  {
+   "id": "r029",
+   "lang": "ru",
+   "first_audio_s": 0.0995,
+   "synth_s": 0.0995,
+   "audio_s": 3.38,
+   "rtf": 0.0294,
+   "normalized": "Робот весит примерно четыре с половиной килограмма."
+  },
+  {
+   "id": "r030",
+   "lang": "ru",
+   "first_audio_s": 0.0571,
+   "synth_s": 0.1367,
+   "audio_s": 3.454,
+   "rtf": 0.0396,
+   "normalized": "Сегодня второй урок, а завтра — третий."
+  },
+  {
+   "id": "r031",
+   "lang": "ru",
+   "first_audio_s": 0.0449,
+   "synth_s": 0.1294,
+   "audio_s": 3.35,
+   "rtf": 0.0386,
+   "normalized": "То есть всё, что нужно, — это микрофон."
+  },
+  {
+   "id": "r032",
+   "lang": "ru",
+   "first_audio_s": 0.0354,
+   "synth_s": 0.1197,
+   "audio_s": 2.943,
+   "rtf": 0.0407,
+   "normalized": "Привет, Маша! Как дела в школе?"
+  },
+  {
+   "id": "r033",
+   "lang": "ru",
+   "first_audio_s": 0.044,
+   "synth_s": 0.0965,
+   "audio_s": 2.663,
+   "rtf": 0.0362,
+   "normalized": "Скажи «Чатти», и я тебя услышу."
+  },
+  {
+   "id": "r034",
+   "lang": "ru",
+   "first_audio_s": 0.0426,
+   "synth_s": 0.155,
+   "audio_s": 3.804,
+   "rtf": 0.0407,
+   "normalized": "Ещё раз: ёлка, ёж, ёмкость."
+  },
+  {
+   "id": "r035",
+   "lang": "ru",
+   "first_audio_s": 0.0419,
+   "synth_s": 0.0935,
+   "audio_s": 2.5,
+   "rtf": 0.0374,
+   "normalized": "Пожалуйста, говори медленнее."
+  },
+  {
+   "id": "e001",
+   "lang": "en",
+   "first_audio_s": 0.0345,
+   "synth_s": 0.125,
+   "audio_s": 3.373,
+   "rtf": 0.0371,
+   "normalized": "Hi! I'm Chatty. Let's play a game."
+  },
+  {
+   "id": "e002",
+   "lang": "en",
+   "first_audio_s": 0.0717,
+   "synth_s": 0.0717,
+   "audio_s": 2.103,
+   "rtf": 0.0341,
+   "normalized": "Your city starts with the letter kay."
+  },
+  {
+   "id": "e003",
+   "lang": "en",
+   "first_audio_s": 0.0583,
+   "synth_s": 0.1374,
+   "audio_s": 4.462,
+   "rtf": 0.0308,
+   "normalized": "I red a book yesterday, and I will read another one today."
+  },
+  {
+   "id": "e004",
+   "lang": "en",
+   "first_audio_s": 0.0613,
+   "synth_s": 0.1076,
+   "audio_s": 3.243,
+   "rtf": 0.0332,
+   "normalized": "Please ree-cord the lesson; it's a great record."
+  },
+  {
+   "id": "e005",
+   "lang": "en",
+   "first_audio_s": 0.0548,
+   "synth_s": 0.1038,
+   "audio_s": 3.104,
+   "rtf": 0.0335,
+   "normalized": "The wind is strong; let's wined the clock."
+  },
+  {
+   "id": "e006",
+   "lang": "en",
+   "first_audio_s": 0.1006,
+   "synth_s": 0.1006,
+   "audio_s": 3.589,
+   "rtf": 0.028,
+   "normalized": "It costs 25 dollars and 50 cents."
+  },
+  {
+   "id": "e007",
+   "lang": "en",
+   "first_audio_s": 0.0939,
+   "synth_s": 0.0939,
+   "audio_s": 3.253,
+   "rtf": 0.0289,
+   "normalized": "The lesson starts at 3 45 P M."
+  },
+  {
+   "id": "e008",
+   "lang": "en",
+   "first_audio_s": 0.0394,
+   "synth_s": 0.0819,
+   "audio_s": 2.129,
+   "rtf": 0.0385,
+   "normalized": "Great job! You did it!"
+  },
+  {
+   "id": "e009",
+   "lang": "en",
+   "first_audio_s": 0.0353,
+   "synth_s": 0.0873,
+   "audio_s": 2.349,
+   "rtf": 0.0372,
+   "normalized": "Oops, I think I made a mistake."
+  },
+  {
+   "id": "e010",
+   "lang": "en",
+   "first_audio_s": 0.0489,
+   "synth_s": 0.0837,
+   "audio_s": 2.245,
+   "rtf": 0.0373,
+   "normalized": "Can you repeat that, please?"
+  },
+  {
+   "id": "e011",
+   "lang": "en",
+   "first_audio_s": 0.0369,
+   "synth_s": 0.1224,
+   "audio_s": 3.893,
+   "rtf": 0.0314,
+   "normalized": "Bangkok, Singapore and Kuala Lumpur are big cities."
+  },
+  {
+   "id": "e012",
+   "lang": "en",
+   "first_audio_s": 0.0447,
+   "synth_s": 0.0936,
+   "audio_s": 2.674,
+   "rtf": 0.035,
+   "normalized": "Say \"stop\", and I will stop."
+  },
+  {
+   "id": "e013",
+   "lang": "en",
+   "first_audio_s": 0.0486,
+   "synth_s": 0.2082,
+   "audio_s": 5.108,
+   "rtf": 0.0408,
+   "normalized": "The word is \"apple\": ay, pee, pee, el, ee."
+  },
+  {
+   "id": "e014",
+   "lang": "en",
+   "first_audio_s": 0.0418,
+   "synth_s": 0.0904,
+   "audio_s": 2.326,
+   "rtf": 0.0389,
+   "normalized": "Don't worry, you'll get it next time."
+  },
+  {
+   "id": "e015",
+   "lang": "en",
+   "first_audio_s": 0.0699,
+   "synth_s": 0.07,
+   "audio_s": 2.208,
+   "rtf": 0.0317,
+   "normalized": "Let's practice the Present Simple."
+  }
+ ]
+}
